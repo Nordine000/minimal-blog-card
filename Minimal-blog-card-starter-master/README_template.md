@@ -8,11 +8,11 @@
 
 <div align="center">
   <h3>
-    <a href="{https://your-demo-link.your-domain}">
+    <a href="https://nordine000.github.io/minimal-blog-card/">
       Demo
     </a>
     <span> | </span>
-    <a href="{https://your-url-to-the-solution}">
+    <a href="https://github.com/Nordine000/minimal-blog-card">
       Solution
     </a>
     <span> | </span>
@@ -88,5 +88,5 @@ Thanks to devChallenges.io for providing this challenge and helping me improve m
 
 ## Author
 
-- Website [your-website.com](https://{your-web-site-link})
-- GitHub [@your-username](https://{github.com/your-usermame})
+- Website [Minimal Blog Card](https://nordine000.github.io/minimal-blog-card/)
+- GitHub [@Nordine000](https://github.com/Nordine000)
